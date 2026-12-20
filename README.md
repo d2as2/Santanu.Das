@@ -1,20 +1,14 @@
-# santanu-das.github.io
+# Santanu.Das
 
 Personal site for Santanu Das, Ph.D., Founder, CEO & CTO of Syntar.
 
 Grayscale design using Syntar's type system (Inter, Source Serif 4, IBM Plex Mono), with the solid black dot as the one recurring mark. Content follows Syntar Brand Guidelines v3.2: no unverified figures, an evidence level on every claim, and "Start a free Gapstone Check" as the main call to action.
 
-## Publish on GitHub Pages (about 5 minutes)
+## Hosting
 
-1. GitHub usernames can't contain dots, so `Santanu.Das.github.io` isn't possible. Pick a username such as `santanu-das`.
-2. Create a public repository named exactly `<username>.github.io`.
-3. Upload every file in this folder to the repository root.
-4. In the repo: Settings > Pages > Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
-5. The site goes live at `https://<username>.github.io/` within a few minutes.
+Served by GitHub Pages from the `main` branch, root folder, at https://d2as2.github.io/Santanu.Das/. A merge to `main` goes live within a few minutes.
 
-If your username is not `santanu-das`, replace `santanu-das` in `index.html`, `robots.txt` and `sitemap.xml`:
-
-    grep -rl santanu-das . | xargs sed -i 's/santanu-das/<username>/g'
+If the site moves (for example to a custom domain), replace `https://d2as2.github.io/Santanu.Das/` in `index.html`, `robots.txt` and `sitemap.xml`, and the `/Santanu.Das/` home link in `404.html`.
 
 ## Files
 
