@@ -76,8 +76,6 @@ a:focus-visible{outline:2px solid #111111;outline-offset:3px}
  .leap p{font-size:17px !important}
  .sec{padding:56px 0 !important}
  .sec p{font-size:17px !important}
- #stack .stackwrap{overflow:visible !important}
- #stack-grid{min-width:0 !important}
  #restraint{margin-top:56px !important}
  .tags{list-style:none;margin:0 0 8px;padding:0;font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.5;color:#333333}
  .tags li{padding:12px 0;border-top:1px solid #EDEDED}
@@ -97,6 +95,7 @@ a:focus-visible{outline:2px solid #111111;outline-offset:3px}
  .mbar .mail{width:48px;flex-shrink:0;border:1px solid #111111;color:#111111}
 }
 @media (max-width:600px) and (prefers-reduced-motion: reduce){.mbar{transition:none}}
+@media (max-width:860px){#stack svg.desk{display:none !important}#stack svg.mob{display:block !important;max-width:640px}#stack-grid{min-width:0 !important}#stack .stackwrap{overflow:visible !important}}
 @media (prefers-reduced-motion: reduce){.veil{transition:none}}
 </style>
 </head>
